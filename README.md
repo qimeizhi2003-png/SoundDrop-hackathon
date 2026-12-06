@@ -62,3 +62,4 @@ Without files, the playhead still runs at the pack's tempo so the interaction ca
 3. Map the response into the shapes used in `src/data/mixer.js` (`TRACKS`, `FILES`).
 
 The globe is a stylised SVG placeholder. To use the real 3D globe, swap the `.globe` block in `pages/Explore.jsx` for `react-globe.gl` and keep the pin, tooltip and fusion logic.
+# SoundDrop-hackathon
